@@ -28,7 +28,7 @@ public class VariblesAndFunctions : MonoBehaviour
 
     
     //creating my function
-    int MultiplyByTwo(int number)
+
     { 
         //cretae a result variable
     }
