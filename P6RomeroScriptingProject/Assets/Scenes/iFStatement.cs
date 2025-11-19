@@ -22,7 +22,7 @@ public class iFStatement : MonoBehaviour
         coffeeTempurature -= Time.deltaTime * 5f;
     }
          
-         void TempuratureTest ()
+       
 
 
 
